@@ -1,0 +1,101 @@
+header {
+  background: url('../images/bg_1.jpg') no-repeat center center/cover;
+  color: white;
+}
+
+header h1, header p {
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.6);
+}
+
+footer {
+  font-size: 0.9rem;
+}
+.carousel-caption {
+  padding: 1rem;
+  font-size: 1rem;
+}
+.carousel-caption h5 {
+  font-weight: bold;
+}
+.accordion-button {
+  font-weight: bold;
+}
+.accordion-body {
+  background: #f9f9f9;
+}
+.video-container {
+  position: relative;
+  display: inline-block;
+}
+#playButton {
+  font-size: 1.5rem;
+  background-color: rgba(0, 123, 255, 0.9);
+  border: none;
+}
+/* Destination Grid */
+main {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 30px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+.card {
+  border: none;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+.card-title {
+  font-weight: 600;
+  margin-top: 10px;
+}
+.card-text {
+  font-size: 0.95rem;
+  color: #555;
+}
+
+.card video {
+  border-radius: 8px 8px 0 0;
+  height: 300px;
+  object-fit: cover;
+}
+.btn-outline-primary {
+  border-radius: 20px;
+  padding: 6px 16px;
+  transition: all 0.3s ease;
+}
+.btn-outline-primary:hover {
+  background-color: #00695c;
+  color: white;
+  border-color: #00695c;
+}
+.modal-content {
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.2);
+}
+.modal-header {
+  background: linear-gradient(to right, #004d40, #00796b);
+  color: white;
+}
+.modal-body {
+  padding: 20px;
+}
+.modal-body p {
+  margin-bottom: 10px;
+}
+.modal-body a {
+  display: inline-block;
+  margin-right: 10px;
+  padding: 6px 12px;
+  border-radius: 6px;
+  background: #26a69a;
+  color: white;
+  text-decoration: none;
+  transition: background 0.3s ease;
+}
+.modal-body a:hover {
+  background: #004d40;
+}
